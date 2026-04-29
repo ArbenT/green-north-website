@@ -1,0 +1,1 @@
+/* The current page keeps its small interactions inline in index.html. */
